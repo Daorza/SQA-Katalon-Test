@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>label_</name>
+   <tag></tag>
+   <elementGuidId>1ded342a-8e30-4299-8985-72329827fe25</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' text-xl ') and contains(concat(' ', normalize-space(@class), ' '), ' leading-none ')]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>.text-xl.leading-none</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>label</value>
+      <webElementGuid>75d6b6a3-cc5d-46b0-b527-1a0ab66eb73f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>for</name>
+      <type>Main</type>
+      <value>toast-error</value>
+      <webElementGuid>e456d40d-3f4c-4925-bdc5-c177a85b7044</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>cursor-pointer text-red-600 hover:text-red-800 text-xl leading-none</value>
+      <webElementGuid>c96ffe9b-2b5e-4029-8e84-812f9ee2ab0b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>
+                            ×
+                        </value>
+      <webElementGuid>cf213056-f736-426d-b83d-481aa18a1807</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-d3d1489f60b2ed9a36b639261eb18994</value>
+      <webElementGuid>b5f4decf-1cb0-4037-acd1-0f4e9ff9f523</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' text-xl ') and contains(concat(' ', normalize-space(@class), ' '), ' leading-none ')]</value>
+      <webElementGuid>4b13c1ce-db41-401b-aca5-039577173e23</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' text-xl ') and contains(concat(' ', normalize-space(@class), ' '), ' leading-none ')]</value>
+      <webElementGuid>ddc459ed-fa1a-4a24-b24c-af746aadc10f</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//label[(text() = '
+                            ×
+                        ' or . = '
+                            ×
+                        ')]</value>
+      <webElementGuid>19972832-ead0-41ae-8e30-6855dd2a3ce0</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

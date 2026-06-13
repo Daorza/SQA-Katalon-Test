@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>input_waktu_selesai</name>
+   <tag></tag>
+   <elementGuidId>13d5ffc6-7208-4c15-86ac-83a30ffd96f5</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@name = 'waktu_selesai']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>[name=&quot;waktu_selesai&quot;]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>input</value>
+      <webElementGuid>3ad2a5cd-5395-43f9-b989-387af93766a5</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>time</value>
+      <webElementGuid>545ac7b6-ba04-4fd6-ace2-2f4760146af8</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>name</name>
+      <type>Main</type>
+      <value>waktu_selesai</value>
+      <webElementGuid>650f45c3-4b74-4f00-82ae-c33906ff264b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>w-full px-4 py-3 border-2 border-gray-200 rounded-xl focus:outline-none focus:border-emerald-500 focus:ring-2 focus:ring-emerald-200 transition-all</value>
+      <webElementGuid>81ac24d3-4195-4928-8271-b4be89103085</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-cccc9ce78ac175a12ccdff4c92441628</value>
+      <webElementGuid>66a6c3f0-16ee-4393-a946-1df3b657f9d9</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@name = 'waktu_selesai']</value>
+      <webElementGuid>b02439c5-3e81-4916-b99e-8a3321496ecc</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@name = 'waktu_selesai']</value>
+      <webElementGuid>7bb3372e-9c8a-4995-981b-a78deee6d019</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//input[@type = 'time' and @name = 'waktu_selesai']</value>
+      <webElementGuid>8a0362a6-b927-42d8-b470-989fa3f4a1d6</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

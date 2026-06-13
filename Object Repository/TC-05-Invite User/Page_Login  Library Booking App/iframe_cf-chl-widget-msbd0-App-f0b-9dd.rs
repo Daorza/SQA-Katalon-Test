@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>iframe_cf-chl-widget-msbd0-App-f0b-9dd</name>
+   <tag></tag>
+   <elementGuidId>8efddfcd-f9a7-4708-adf1-186d2bacecac</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@title = 'Widget containing a Cloudflare security challenge']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>[title=&quot;Widget\ containing\ a\ Cloudflare\ security\ challenge&quot;]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>CSS</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>iframe</value>
+      <webElementGuid>26b48e0e-aa32-4066-9f8b-aeff8c9b13d6</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>src</name>
+      <type>Main</type>
+      <value>https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/ov2/av0/rch/msbd0/0x4AAAAAAB7hTzPz5mNjJs1V/light/fbE/new/normal?lang=auto</value>
+      <webElementGuid>7c74afe0-9563-4837-9351-0dee5889d23d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>allow</name>
+      <type>Main</type>
+      <value>cross-origin-isolated; fullscreen; autoplay; keyboard-map; gamepad; xr-spatial-tracking</value>
+      <webElementGuid>fe893893-bcd8-4483-8855-eaf4e4c8fc7f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>sandbox</name>
+      <type>Main</type>
+      <value>allow-same-origin allow-scripts allow-popups</value>
+      <webElementGuid>c45aabdc-1ca1-48a7-93e4-6f7955f735aa</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>cf-chl-widget-msbd0</value>
+      <webElementGuid>74fec30e-c281-4857-ac7f-a2e2274da572</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tabindex</name>
+      <type>Main</type>
+      <value>0</value>
+      <webElementGuid>49c764ad-c71c-4b17-a462-77c629bbbc79</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>title</name>
+      <type>Main</type>
+      <value>Widget containing a Cloudflare security challenge</value>
+      <webElementGuid>019cd6bf-64c3-49e1-9ddb-cc10b8d7bdd9</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-a0da4172eff58cafa33550530d489c8b</value>
+      <webElementGuid>e2eac8be-4df5-4a22-a283-f7693a295c2a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@title = 'Widget containing a Cloudflare security challenge']</value>
+      <webElementGuid>4341a0a9-fc3e-4a09-aec2-f5a2ee460414</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>ref_element</name>
+      <type>Main</type>
+      <value>Object Repository/TC-05-Invite User/Page_Login  Library Booking App/div_div-ing App-f0b</value>
+      <webElementGuid>652fd80d-47a5-4386-bec2-a1a4022b29a9</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>ref_element_is_shadow_root</name>
+      <type>Main</type>
+      <value>true</value>
+      <webElementGuid>bef8c038-2b38-4c66-aac2-be373b3d86ef</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@title = 'Widget containing a Cloudflare security challenge']</value>
+      <webElementGuid>02a71853-e153-4d99-8148-81af7070577b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//iframe[@src = 'https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/ov2/av0/rch/msbd0/0x4AAAAAAB7hTzPz5mNjJs1V/light/fbE/new/normal?lang=auto' and @id = 'cf-chl-widget-msbd0' and @title = 'Widget containing a Cloudflare security challenge']</value>
+      <webElementGuid>70d3c6fb-5de1-47d8-8cbc-7f79e04069dd</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

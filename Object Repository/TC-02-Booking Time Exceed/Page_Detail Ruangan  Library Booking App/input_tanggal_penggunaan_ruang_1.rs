@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>input_tanggal_penggunaan_ruang_1</name>
+   <tag></tag>
+   <elementGuidId>c139e406-a1f3-488a-a5f7-0d8f8f468b50</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@name = 'tanggal_penggunaan_ruang']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>[name=&quot;tanggal_penggunaan_ruang&quot;]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>input</value>
+      <webElementGuid>069e5055-b09a-40b7-a554-7b6db8097ec7</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>date</value>
+      <webElementGuid>ad526335-db07-49be-aa14-b127771f7d6c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>name</name>
+      <type>Main</type>
+      <value>tanggal_penggunaan_ruang</value>
+      <webElementGuid>8e1f7f96-0533-4d0e-80a1-81626d068e58</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>w-full px-4 py-3 border-2 border-gray-200 rounded-xl focus:outline-none focus:border-emerald-500 focus:ring-2 focus:ring-emerald-200 transition-all</value>
+      <webElementGuid>440fb1b8-98cf-4939-8c26-371e82d3ad11</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-e14b1f7a0a32cc83c9fa38626d9c5bd4</value>
+      <webElementGuid>79bb044b-39e5-4bac-8234-87829a07b0f4</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@name = 'tanggal_penggunaan_ruang']</value>
+      <webElementGuid>4f7d6116-2961-4444-8459-134b30792c24</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@name = 'tanggal_penggunaan_ruang']</value>
+      <webElementGuid>3c37cd4d-7d2b-4061-9459-ed5c38749d1e</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//input[@type = 'date' and @name = 'tanggal_penggunaan_ruang']</value>
+      <webElementGuid>9de8d6f5-8d7f-44c5-99ad-84af801838fc</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>
